@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+.pnp/
+.pnp.js
+
+# Build outputs
+dist/
+client/dist/
+build/
+.next/
+
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.vercel/
+
+# Upload files
+uploads/
+*.jpg
+*.jpeg
+*.png
+*.gif
+
+# Test coverage
+coverage/
+
+# Misc
+*.pem
+.npm
+.eslintcache
+*.out
+*.err
+.chrome-headless/
+.edge-headless/
+client/.vite-dev.stdout.log
+client/.vite-dev.stderr.log
+login-dom.html
+login-page.png
